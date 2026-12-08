@@ -32,7 +32,7 @@ function NotFound() {
 
 export default function App() {
   return (
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter>
       <ScrollTop />
       <Toaster />
       <Routes>
